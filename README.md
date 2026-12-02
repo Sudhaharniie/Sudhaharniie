@@ -1,32 +1,69 @@
-## 👩‍💻 About Me  
+# Hi, I'm Sudhaharniie Thevar 
 
-Hi there, I'm Sudhaharniie
+### Cloud Technology & Information Security Graduate | AWS Certified | Exploring AI & Cybersecurity
 
-I am a B.Tech student passionate about **Cloud Computing, Artificial Intelligence, and Cybersecurity**.  
-Currently, I am in my **learning and growing phase**, exploring new technologies and working on projects to sharpen my skills.  
+I'm a 2026 B.Tech graduate in Cloud Technology and Information Security, passionate about building practical solutions using Cloud Computing, Cybersecurity, and Data Science
 
- I believe:  
-*"Every expert was once a beginner, and every step forward is progress."*  
+I enjoy learning new technologies, experimenting with tools, solving technical problems, and turning theoretical knowledge into hands-on projects.
 
 
-### 🌱 What I’m Learning  
-- **Cloud Platforms**: Azure & AWS  
-- **Cybersecurity**: Ethical Hacking basics  
-- **Programming**: Python, C  
-- **Operating Systems**: Linux & Windows  
 
+### 👩‍💻 About Me
 
-### 🚀 My Mindset  
-- *“Learning never stops – every mistake is a lesson.”*  
-- Curious and positive, always open to new challenges  
-- Believe in learning by doing and growing step by step  
+- 🎓 B.Tech Graduate in Cloud Technology and Information Security (2026)
+- ☁️ AWS Certified
+- 🔐 Interested in Cloud Security and Cybersecurity and Data Science
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 💻 Practising Python, Java 
+- 🐧 Exploring Linux, networking and security tools
+- 🚀 Focused on building practical projects and improving technical skills
 
+### 🛠️ Technical Skills & Technologies
 
-### 🎯 My Goals  
-- Build strong skills in **Cloud, AI, and Cybersecurity**  
-- Work on projects that make a real impact  
-- Gain industry experience through **internships and hackathons**  
-- Keep improving myself every day with consistency and practice  
+**Cloud & Infrastructure**
+- Amazon Web Services (AWS)
+- Microsoft Azure
+- Docker (Learning)
+- Linux
+
+**Programming**
+- Python
+- Java
+
+**Cybersecurity**
+- Nmap
+- Wireshark
+- Kali Linux
+- Metasploit
+- Digital Forensics
+
+**Tools**
+- Git & GitHub
+- VS Code
+- Windows
+- Linux
+
+### 📂 Featured Repositories
+
+- [Cloud Web Services Learning](https://github.com/Sudhaharniie/Sudha-cws-) – Cloud computing concepts and learning resources.
+- [CodeAlpha](https://github.com/Sudhaharniie/CodeAlpha) – Programming internship tasks and practice.
+- [Rick and Morty](https://github.com/Sudhaharniie/Rick-and-Morty) – JavaScript-based repository.
+
+### 🎯 Current Focus
+
+- Strengthening AWS and Cloud Security skills.
+- Building hands-on cybersecurity projects.
+- Exploring AI and Machine Learning.
+- Improving Python and Java programming.
+- Developing real-world projects and documenting my learning journey.
+
+### 🤝 Let's Connect
+
+I'm always interested in learning, collaborating, and connecting with people in Cloud Computing, Cybersecurity, and AI.
+
+---
+
+*"Learn continuously. Build consistently. Improve every day."*  
 
 
 
