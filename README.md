@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Sudhaharniie Thevar - Cloud Technology, Cybersecurity and Data Science">
+</p>
+
 # Hi, I'm Sudhaharniie Thevar 
 
 ### Cloud Technology & Information Security Graduate | AWS Certified | Exploring AI & Cybersecurity
