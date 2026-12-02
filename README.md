@@ -5,72 +5,23 @@
 </p>
 
 
-# Hi, I'm Sudhaharniie Thevar 
+<h2 align="center">👋 Hi, I'm Sudhaharniie Thevar</h2>
 
-### Cloud Technology & Information Security Graduate | AWS Certified | Exploring AI & Cybersecurity
+<p align="center">
+  Cloud Technology & Information Security Graduate | AWS Certified
+</p>
 
-I'm a 2026 B.Tech graduate in Cloud Technology and Information Security, passionate about building practical solutions using Cloud Computing, Cybersecurity, and Data Science
+## 🚀 About Me
 
-I enjoy learning new technologies, experimenting with tools, solving technical problems, and turning theoretical knowledge into hands-on projects.
+I'm a 2026 B.Tech graduate in Cloud Technology and Information Security, interested in building practical skills across Cloud Computing, Cybersecurity, and Data Science.
 
+- ☁️ Exploring AWS and Cloud technologies
+- 🔐 Learning Cybersecurity and Information Security
+- 📊 Exploring Data Science and Python
+- 💻 Practising programming and building academic projects
+- 🎯 Focused on hands-on learning and continuous improvement
 
-
-### 👩‍💻 About Me
-
-- 🎓 B.Tech Graduate in Cloud Technology and Information Security (2026)
-- ☁️ AWS Certified
-- 🔐 Interested in Cloud Security and Cybersecurity and Data Science
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 💻 Practising Python, Java 
-- 🐧 Exploring Linux, networking and security tools
-- 🚀 Focused on building practical projects and improving technical skills
-
-### 🛠️ Technical Skills & Technologies
-
-**Cloud & Infrastructure**
-- Amazon Web Services (AWS)
-- Microsoft Azure
-- Docker (Learning)
-- Linux
-
-**Programming**
-- Python
-- Java
-
-**Cybersecurity**
-- Nmap
-- Wireshark
-- Kali Linux
-- Metasploit
-- Digital Forensics
-
-**Tools**
-- Git & GitHub
-- VS Code
-- Windows
-- Linux
-
-### 📂 Featured Repositories
-
-- [Cloud Web Services Learning](https://github.com/Sudhaharniie/Sudha-cws-) – Cloud computing concepts and learning resources.
-- [CodeAlpha](https://github.com/Sudhaharniie/CodeAlpha) – Programming internship tasks and practice.
-- [Rick and Morty](https://github.com/Sudhaharniie/Rick-and-Morty) – JavaScript-based repository.
-
-### 🎯 Current Focus
-
-- Strengthening AWS and Cloud Security skills.
-- Building hands-on cybersecurity projects.
-- Exploring AI and Machine Learning.
-- Improving Python and Java programming.
-- Developing real-world projects and documenting my learning journey.
-
-### 🤝 Let's Connect
-
-I'm always interested in learning, collaborating, and connecting with people in Cloud Computing, Cybersecurity, and AI.
-
----
-
-*"Learn continuously. Build consistently. Improve every day."*  
+I believe in learning by doing, building projects, and improving one step at a time.
 
 
 
