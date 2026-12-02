@@ -1,7 +1,8 @@
 
 <p align="center">
-  <img src="./profile-banner.png" width="100%" alt="Sudhaharniie Thevar - Cloud Technology, Cybersecurity and Data Science">
+  <img src="https://raw.githubusercontent.com/Sudhaharniie/Sudhaharniie/main/profile_banner" width="100%" alt="Sudhaharniie Thevar Banner">
 </p>
+
 
 # Hi, I'm Sudhaharniie Thevar 
 
